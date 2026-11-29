@@ -7,3 +7,4 @@ PyGithub
 langgraph
 pytest
 ruff
+streamlit

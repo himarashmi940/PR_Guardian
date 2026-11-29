@@ -95,3 +95,18 @@ The workflow fetches PR data and passes it to the static review module. It
 reports the PR title, author, source and target branches, changed-file count,
 and findings. Fetch failures are reported with sanitized messages. It does
 not execute PR code or write comments, push changes, or merge pull requests.
+
+## Streamlit dashboard
+
+Install the project dependencies, then launch the dashboard from the project
+root:
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run dashboard/app.py
+```
+
+Enter a repository and pull request number, then select **Review PR**. The
+dashboard calls the existing workflow, displays findings by severity, and
+offers the generated Markdown report for download. It is read-only and does
+not execute pull request code.
